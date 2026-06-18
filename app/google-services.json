@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "970753629597",
+    "firebase_url": "https://belajarfirebase-ba99b-default-rtdb.firebaseio.com",
+    "project_id": "belajarfirebase-ba99b",
+    "storage_bucket": "belajarfirebase-ba99b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:970753629597:android:9a5e41703fb610c51c2374",
+        "android_client_info": {
+          "package_name": "com.example.belajarfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKZcCeZeoTrMP6lsl8pvqG6ri8Jv3sk1w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
